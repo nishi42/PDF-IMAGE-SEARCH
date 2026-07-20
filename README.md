@@ -120,4 +120,12 @@ pdf-image-search/
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). This covers the code in this repository only.
+
+The CLIP model weights are **not bundled or redistributed** here — they're
+downloaded separately by `sentence-transformers`/Hugging Face on first run,
+under their own terms. OpenAI's original CLIP is MIT-licensed, but the
+`sentence-transformers/clip-ViT-*` checkpoints used here don't carry an
+explicit license tag on their Hugging Face model cards, so if you plan to
+redistribute this tool with the weights pre-downloaded, or otherwise rely on
+the weights' licensing, verify the terms yourself rather than assuming MIT.
